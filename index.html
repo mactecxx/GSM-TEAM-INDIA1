@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GSM TEAM INDIA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* --- RESET & BASICS --- */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        /* --- CARD CONTAINER --- */
+        .card-container {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 420px; /* Mobile standard width */
+            min-height: 100vh;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            position: relative;
+            padding-bottom: 40px;
+        }
+
+        /* --- HEADER SECTION --- */
+        .header {
+            background: linear-gradient(135deg, #0052cc 0%, #0073e6 100%);
+            height: 180px;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+        }
+
+        /* --- PROFILE PHOTO --- */
+        /* I set this to your YouTube channel image automatically */
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            background-color: #fff;
+            border-radius: 50%;
+            border: 4px solid #fff;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            transform: translateY(50%); /* Pushes it half out of the header */
+            object-fit: cover;
+        }
+
+        /* --- TEXT INFO --- */
+        .info-section {
+            text-align: center;
+            margin-top: 70px; /* Space for the photo */
+            padding: 0 20px;
+        }
+        .business-name {
+            font-size: 24px;
+            font-weight: 700;
+            color: #222;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .tagline {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        /* --- BUTTONS --- */
+        .btn-wrapper {
+            padding: 0 20px;
+            margin-bottom: 15px;
+        }
+
+        .label {
+            font-size: 12px;
+            font-weight: 600;
+            color: #888;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            display: block;
+            text-align: left;
+            padding-left: 5px;
+        }
+
+        /* Grid for Side-by-Side Buttons */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        /* Standard Button Style */
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            color: #fff;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .btn:active { transform: scale(0.97); }
+        .btn i { margin-right: 8px; font-size: 18px; }
+
+        /* Colors */
+        .btn-call { background: #0052cc; }
+        .btn-wa   { background: #25D366; }
+        .btn-yt   { background: #FF0000; }
+        .btn-insta { 
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); 
+        }
+        .btn-map  { background: #34A853; }
+
+        /* Full Width Button */
+        .btn-full { width: 100%; margin-bottom: 15px; }
+
+        /* --- FOOTER --- */
+        .footer {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 12px;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card-container">
+        
+        <div class="header">
+            <img src="https://yt3.googleusercontent.com/ytc/APkrFKb-y2Q-y2Q-y2Q-y2Q" 
+                 alt="Logo" 
+                 class="profile-img"
+                 onerror="this.src='https://cdn-icons-png.flaticon.com/512/10892/10892514.png'"> 
+                 </div>
+
+        <div class="info-section">
+            <h1 class="business-name">GSM TEAM INDIA</h1>
+            <p class="tagline">Mobile Solutions & Services</p>
+        </div>
+
+        <div class="btn-wrapper">
+            <span class="label">Main Office (+91 82838 11416)</span>
+            <div class="grid-2">
+                <a href="tel:+918283811416" class="btn btn-call">
+                    <i class="fa-solid fa-phone"></i> Call
+                </a>
+                <a href="https://wa.me/918283811416?text=Hi%20GSM%20Team,%20I%20have%20a%20business%20inquiry." class="btn btn-wa">
+                    <i class="fa-brands fa-whatsapp"></i> Chat
+                </a>
+            </div>
+        </div>
+
+        <div class="btn-wrapper">
+            <span class="label">Support Team (+91 98786 77939)</span>
+            <div class="grid-2">
+                <a href="tel:+919878677939" class="btn btn-call">
+                    <i class="fa-solid fa-phone"></i> Call
+                </a>
+                <a href="https://wa.me/919878677939?text=Hi%20GSM%20Team,%20I%20need%20support." class="btn btn-wa">
+                    <i class="fa-brands fa-whatsapp"></i> Chat
+                </a>
+            </div>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid #eee; margin: 20px;">
+
+        <div class="btn-wrapper">
+            <span class="label">Connect With Us</span>
+            
+            <a href="https://www.youtube.com/@gsmteamindia" class="btn btn-yt btn-full">
+                <i class="fa-brands fa-youtube"></i> Subscribe on YouTube
+            </a>
+
+            <a href="https://www.instagram.com/gsmteamindia" class="btn btn-insta btn-full">
+                <i class="fa-brands fa-instagram"></i> Follow on Instagram
+            </a>
+
+            <a href="https://www.google.com/maps/@31.1607187,75.2119251,3a,75y,46.39h,76.3t/data=!3m7!1e1!3m5!1sC31EEZd_8yqHqqFTErxErQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D13.69969978655169%26panoid%3DC31EEZd_8yqHqqFTErxErQ%26yaw%3D46.385046473500964!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D" class="btn btn-map btn-full">
+                <i class="fa-solid fa-location-dot"></i> Visit Our Office
+            </a>
+        </div>
+
+        <div class="footer">
+            &copy; 2024 GSM TEAM INDIA
+        </div>
+
+    </div>
+
+</body>
+</html>
